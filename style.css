@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.7;
+}
+
+header {
+    background: #e6802d;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 7px;
+}
+
+nav a:hover {
+    color: #71afd6;
+}
+
+#home {
+    background: #dceeff;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+#home h1 {
+    font-size: 38px;
+    color: #102a43;
+}
+
+#home h2 {
+    color: #042c4c;
+    margin: 10px;
+}
+
+#home p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #102a43;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    max-width: 750px;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    color: #1672bb;
+    margin-bottom: 12px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill-list div {
+    background: white;
+    padding: 15px 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.btn {
+    display: inline-block;
+    background: #1672bb;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #102a43;
+}
+
+#contact a {
+    color: #1672bb;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
